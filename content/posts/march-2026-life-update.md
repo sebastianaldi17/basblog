@@ -56,5 +56,4 @@ I heard that reducing my weight & doing cardio will help with blood pressure, so
 # Future plans
 - I hope 創 really comes out next Thursday (**2nd of April**), because if it does then I can unlock it on the **13th of April** (no way in hell I can do 2000 life master difficulty, I will have to do 3000 life expert difficulty).
 - JLPT registration will be open on the **7th of April**, and honestly I'm still having doubts on whether to take the N2 this July or not. It's a stupid thought where if I do end up passing the N2 but have horrible Japanese due to not practicing my conversational skills, people would mock me for it.
-  - If I do end up taking it, I guess I need to hurry up and continue my Goi (語彙) project, because I think my biggest weakness is still vocabulary (which affects reading & listening as well, because if I don't even know the words, context clues can only get you so far)
 - Gonna keep continuing my 10K training plan, which should theoretically end in 6 weeks.

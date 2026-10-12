@@ -24,15 +24,6 @@ cover:
 
 Ok there was a lot of things happening, but I haven't updated my blog because I don't really see a benefit to it.
 
-# JLPT
-So as part of my JLPT study, I made [jakuten](https://jakuten.sebastianaldi.com/) and [goi](https://goi.sebastianaldi.com/) but I'm ashamed to admit that I have abandoned it at the moment. I'm too focused on learning through soumatome & mock exams that I have no other choice to not maintain it for the time being.
-
-Ironically I made them as tools for learning, but I didn't use them at all. What I did instead was to make an anki deck based on the data I have on hand. I'm ashamed to admit that I used AI to generate a python script that outputs an anki deck. Anki is part of my daily routine alongside exercise so I actually did end up using the decks generated this way.
-
-I've pretty much accepted the fact that going from N3 to N2 in 2-3 months is too crazy, but I will try my best anyway.
-
-After the test next Sunday (5th of July, 2026) I will share the anki decks / the generated script as part of an update.
-
 # Body weight & blood pressure progress
 So around May - early June I hit a huge... something? I don't know what to call it but my mental wasn't something I would call "good". My health regressed very badly, with my body weight reaching 71.5kg at one point. My blood pressure was constantly above 130/85 too.
 

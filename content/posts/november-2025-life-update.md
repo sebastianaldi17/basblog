@@ -61,7 +61,6 @@ The newest version of Chunithm, X-Verse, was released on the 20th of November. S
 # Future plans
 
 - I should recover from my acid reflux episode soon, so I plan on resuming my 10K training plan on December.
-- I want to continue my personal project, Goi (語彙). By the end of December I want to at least have my Spring Boot backend running.
 - I haven't taken my N3 certificate, so I plan on doing so sometime around December, ideally when there is a gathering in Jakarta with my ex co-workers.
     - I don't know if my N3 skills have atrophied or not, so maybe I will take a mock exam to see how much knowledge I retained. This should determine if I want to take N2 next year or not.
 - Goodbye maimai, hello Chunithm. Chunithm will be my main arcade rhythm game from now on. I'm still open to play maimai / Pump It Up / Sound Voltex / IIDX though.

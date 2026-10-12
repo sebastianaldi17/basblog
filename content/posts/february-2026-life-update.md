@@ -54,11 +54,6 @@ My blood pressure is consistently high though, despite the fact that I am trying
 
 Work has been very stressful I can't lie... Hopefully once the dust settles my health improves.
 
-# Goi (語彙)
-At some point I was bored of playing rhythm games at home, to the point that I resumed my personal project of mine. Java & Spring is not too scary once the project is somewhat initialized, only the barrier of entry is kind of high due to needing knowledge off how things work & what annotations are there.
-
-Turns out the amount of backend code needed for my personal project wasn't too high, so it is what it is I guess. I will start the frontend side sometime on March (maybe).
-
 # Future plans
 
 - Gonna watch King of Performai with my arcade friends tomorrow. Hyped about what new song is composed for the competition :smile:

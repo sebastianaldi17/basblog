@@ -61,15 +61,6 @@ I got to take a picture with the guest stars & get their signature on the offici
 
 Will I join any future tournaments? Unlikely, unless my friend group joins as well, or if the guest star is someone who I want to meet
 
-# Goi (語彙) progress
-I divided my project into 3 main phases:
-
-- Initial DB population using node.js
-- Backend using Java Spring Boot
-- Frontend using either vanilla React or Vue
-
-I recently managed to finish the first phase, so I can finally move on to coding in Java. I'm in kind of a dilemma, because making a Spring Boot project is more convenient in IntelliJ, but my preferred editor is VSCode ~~(especially due to my workplace providing GitHub Copilot)~~
-
 # Future plans
 - I'm probably gonna quit maimai until they release the final boss song (a 4 minute banger), then I would come back for a while to play it, then quit again for the foreseeable future
   - Chunithm is my new arcade rhythm game addiction

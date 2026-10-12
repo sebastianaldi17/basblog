@@ -30,7 +30,6 @@ Thankfully I've been somewhat active in writing blog posts, so I could fill the 
 - Purchasing a domain & hosting my personal site, as well as this blog on that domain
 - Learned some react native, but since I never used it I think I already mostly forgot how to use it
 - Used a split keyboard but ended up selling it to a friend
-- Created a personal project (maisocial) but ended up abandoning it due to me quitting maimai
 - Took the N3 JLPT exam on July & ended up passing, so I didn't take any JLPT test on December
 - Tried applying for a job at PayPay, but ended up getting rejected without even getting an online coding test
 - First time resigning from a job (previously I was laid off)
@@ -95,13 +94,6 @@ If my friend ends up not wanting to join a 10K event, I'll run by myself if I ne
 My body weight actually reached 66kg during my 5K training regimen, but the stress of living screwed me over by handing me a sugar addiction debuff. As of writing, my weight is hovering around 70.5 - 71.5 kg (not overweight, but about to be, according to BMI), and my blood pressure's systole (upper number) is around 140 - 150.
 
 I hope the new year motivation is enough to cut off my sugar addiction, and that my 10K training regimen will reduce my weight back to healthy levels.
-
-## Code: Finish my personal project - goi (語彙)
-MaiSocial was a personal project to pad my CV & I hoped for it to be used by the community, but things happened and I ended up stopping the project. Since that is the case, then I could say that this project is not finished.
-
-Goi is a curated vocabulary list of Japanese words, since I feel that my biggest weakness is vocabulary and listening. This project is a means to help with my Japanese vocabulary, and hopefully help others who are interested in taking the JLPT.
-
-As of writing only the DB population script is done. I have yet to start the backend (which I plan to use Spring Boot) and frontend (not sure what I will use for this one). Hopefully I could finish it by the first half of the year so that I could use it as a supplement to my N2 goal.
 
 ## Career: Re-apply for a Software Engineer job in Japan
 It's kind of a yearly tradition at this point, ever since I was laid off by Tokopedia/Bytedance on 2024. I got rejected at 2024, and despite my improved skillset & polished CV, I still got rejected at 2025. PayPay has a cooldown period of 1 year, which is why I said that it's a yearly tradition. Not that I have to join Paypay, but I'm not sure how open other companies are to foreign Software Engineers.
